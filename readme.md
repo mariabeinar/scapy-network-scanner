@@ -18,20 +18,6 @@ Nmap was used as a technical reference throughout development, helping explore s
 - Python 3
 - Scapy
 
-## Project Structure
-
-SQUIRREL-SCAN/
-│
-├── main.py
-├── ping_sweep.py
-├── syn.py
-├── udp.py
-├── xmas.py
-│
-├── requirements.txt
-└── readme.md
-```
-
 ## Installation
 
 Clone the repository:
@@ -42,7 +28,7 @@ git clone https://github.com/mariabeinar/scapy-network-scanner
 Navigate to the project directory:
 
 bash
-cd squirrel-scan
+cd scapy-network-scanner
 
 Install the dependencies:
 
@@ -93,4 +79,4 @@ The following features are planned for future versions:
 - [Python Documentation](https://docs.python.org/3/)
 
 ## Disclaimer
-Squirrel Scan was developed for educational purposes and cybersecurity learning. It should only be used on networks and systems owned by the user or where explicit authorization for testing has been granted.
+This Scapy Network Scanner was developed for educational purposes and cybersecurity learning. It should only be used on networks and systems owned by the user or where explicit authorization for testing has been granted.
