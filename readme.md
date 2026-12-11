@@ -22,15 +22,31 @@ Nmap was used as a technical reference throughout development, helping explore s
 
 Clone the repository:
 
-bash
+```
 git clone https://github.com/mariabeinar/scapy-network-scanner
+```
 
 Navigate to the project directory:
 
-bash
+```
 cd scapy-network-scanner
+```
 
 Install the dependencies:
+
+```
+pip install -r requirements.txt
+```
+
+## Usage
+
+Run the application with the required privileges for packet transmission and capture:
+
+```
+sudo python3 main.py
+```
+
+
 
 bash
 pip install -r requirements.txt
