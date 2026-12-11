@@ -1,7 +1,7 @@
-# Squirrel Scan
+
 ### Network Discovery & Port Scanner
 
-Squirrel Scan is a network discovery and port scanning tool developed in Python using Scapy. It combines TCP SYN, UDP, and XMAS scanning techniques for port analysis.
+This tool is a network discovery and port scanning tool developed in Python using Scapy. It combines TCP SYN, UDP, and XMAS scanning techniques for port analysis.
 
 Nmap was used as a technical reference throughout development, helping explore scanning techniques, understand network responses, and compare different approaches to port scanning.
 
