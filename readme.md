@@ -61,6 +61,7 @@ This project was developed as a hands-on learning experience focused on:
 
 The following features are planned for future versions:
 
+- [ ] **Ping Sweep:** implement ICMP-based host discovery to identify active devices within a specified network range.
 - [ ] **IPv6 Support:** extend target validation and scanning capabilities to IPv6 addresses and networks.
 - [ ] **URL Validation:** improve URL parsing and validation, including scheme, hostname, and port extraction.
 - [ ] **URL Port Handling:** automatically identify and use explicitly specified ports in URLs when preparing scanning targets.
